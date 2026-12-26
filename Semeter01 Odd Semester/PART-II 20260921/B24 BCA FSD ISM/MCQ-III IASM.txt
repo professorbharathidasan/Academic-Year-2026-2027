@@ -1,0 +1,174 @@
+1. What is the primary objective of database security?
+A. To increase database size
+B. To protect data from unauthorized access and modification
+C. To improve display quality
+D. To increase processing speed
+ANSWER: B
+
+2. Which of the following is an important requirement of database security?
+A. Confidentiality
+B. Integrity
+C. Availability
+D. All of the above
+ANSWER: D
+
+3. What does database reliability mean?
+A. Ability of a database to provide consistent and dependable services
+B. Ability to increase screen resolution
+C. Ability to delete all records
+D. Ability to reduce computer memory
+ANSWER: A
+
+4. Which property ensures that database information is accurate and consistent?
+A. Confidentiality
+B. Integrity
+C. Availability
+D. Authentication
+ANSWER: B
+
+5. What is sensitive data?
+A. Data that is publicly available
+B. Data that requires special protection
+C. Data that is not useful
+D. Data that is temporary
+ANSWER: B
+
+6. Which of the following is an example of sensitive data?
+A. Public weather information
+B. General news
+C. Bank account details
+D. Public advertisements
+ANSWER: C
+
+7. What is the main purpose of access control in database security?
+A. To allow everyone to access data
+B. To restrict access to authorized users
+C. To increase database size
+D. To delete duplicate records
+ANSWER: B
+
+8. What is an inference attack in database security?
+A. An attack that damages hardware
+B. An attack that obtains sensitive information from available data
+C. An attack that deletes database tables
+D. An attack that increases storage capacity
+ANSWER: B
+
+9. Which of the following can help prevent inference attacks?
+A. Access control
+B. Query restriction
+C. Data suppression
+D. All of the above
+ANSWER: D
+
+10. What is multilevel security?
+A. A security system that provides different access levels based on data classification
+B. A system that allows unrestricted access
+C. A system that deletes confidential data
+D. A system used only for database backup
+ANSWER: A
+
+11. Which of the following is commonly used in multilevel security classification?
+A. Public, Internal, Confidential and Secret
+B. Small, Medium and Large
+C. Input, Output and Process
+D. Primary, Secondary and Tertiary
+ANSWER: A
+
+12. What is the main purpose of multilevel security?
+A. To provide different security permissions for different users
+B. To increase network speed
+C. To reduce database size
+D. To remove database tables
+ANSWER: A
+
+13. Which of the following is a type of computer crime?
+A. Data theft
+B. Unauthorized access
+C. Identity theft
+D. All of the above
+ANSWER: D
+
+14. What is hacking in computer security?
+A. Authorized software development
+B. Unauthorized access to computer systems
+C. Data backup
+D. Database installation
+ANSWER: B
+
+15. Which crime involves stealing personal information to misuse another person's identity?
+A. Phishing
+B. Identity theft
+C. Data backup
+D. Encryption
+ANSWER: B
+
+16. What is phishing?
+A. A technique used to protect data
+B. A fraudulent attempt to obtain sensitive information
+C. A database management technique
+D. A file compression method
+ANSWER: B
+
+17. What are ethical issues in information security?
+A. Privacy and confidentiality
+B. Unauthorized data access
+C. Misuse of information
+D. All of the above
+ANSWER: D
+
+18. Which ethical principle focuses on protecting personal information?
+A. Privacy
+B. Availability
+C. Performance
+D. Efficiency
+ANSWER: A
+
+19. What is the ethical responsibility of a database administrator?
+A. Sharing passwords with everyone
+B. Protecting confidential information
+C. Modifying data without permission
+D. Disclosing user information publicly
+ANSWER: B
+
+20. Which of the following is an effective method of protecting data?
+A. Encryption
+B. Access control
+C. Regular backup
+D. All of the above
+ANSWER: D
+
+21. What is the purpose of database backup?
+A. To permanently delete data
+B. To recover data in case of loss or failure
+C. To increase unauthorized access
+D. To reduce data security
+ANSWER: B
+
+22. Which technique converts readable data into an unreadable format?
+A. Decryption
+B. Encryption
+C. Data entry
+D. Data sorting
+ANSWER: B
+
+23. What is the purpose of a firewall?
+A. To protect a network from unauthorized access
+B. To increase database storage
+C. To create database tables
+D. To format hard disks
+ANSWER: A
+
+24. Which of the following helps monitor database activities?
+A. Audit logs
+B. Image editing
+C. File compression
+D. Screen resolution
+ANSWER: A
+
+25. Which practice is recommended for protecting sensitive database information?
+A. Using weak passwords
+B. Sharing login credentials
+C. Applying strong passwords and access restrictions
+D. Allowing unrestricted access
+ANSWER: C

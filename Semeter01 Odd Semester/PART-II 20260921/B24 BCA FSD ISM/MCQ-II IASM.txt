@@ -1,0 +1,174 @@
+1. What is the main purpose of confusion in cryptography?
+A. To hide the relationship between the key and ciphertext
+B. To increase file size
+C. To reduce encryption speed
+D. To delete plaintext
+ANSWER: A
+
+2. Which cryptographic principle makes the relationship between plaintext and ciphertext complex?
+A. Diffusion
+B. Confusion
+C. Compression
+D. Authentication
+ANSWER: B
+
+3. What is the main purpose of diffusion in cryptography?
+A. To hide the relationship between the key and ciphertext
+B. To spread the influence of each plaintext bit over many ciphertext bits
+C. To reduce the size of data
+D. To remove the encryption key
+ANSWER: B
+
+4. Who introduced the concepts of confusion and diffusion in cryptography?
+A. Charles Babbage
+B. Claude Shannon
+C. Alan Turing
+D. Bill Gates
+ANSWER: B
+
+5. Which type of cryptography uses the same key for encryption and decryption?
+A. Asymmetric key cryptography
+B. Public key cryptography
+C. Symmetric key cryptography
+D. Hash cryptography
+ANSWER: C
+
+6. Which of the following is an advantage of symmetric key encryption?
+A. Faster encryption and decryption
+B. No key is required
+C. It uses two different keys
+D. It does not require algorithms
+ANSWER: A
+
+7. Which of the following is an example of a symmetric key algorithm?
+A. RSA
+B. DES
+C. Diffie-Hellman
+D. DSA
+ANSWER: B
+
+8. What is another name for asymmetric key cryptography?
+A. Secret key cryptography
+B. Private key cryptography
+C. Public key cryptography
+D. Single key cryptography
+ANSWER: C
+
+9. How many keys are used in asymmetric key cryptography?
+A. One
+B. Two
+C. Three
+D. Four
+ANSWER: B
+
+10. Which pair of keys is used in asymmetric key cryptography?
+A. Encryption key and hash key
+B. Public key and private key
+C. Secret key and hash key
+D. Plaintext key and ciphertext key
+ANSWER: B
+
+11. What is the main purpose of encryption?
+A. To convert readable data into an unreadable format
+B. To delete data permanently
+C. To increase data size
+D. To format a storage device
+ANSWER: A
+
+12. What is the reverse process of encryption called?
+A. Authentication
+B. Decryption
+C. Diffusion
+D. Hashing
+ANSWER: B
+
+13. What is the full form of DES?
+A. Data Encryption Standard
+B. Digital Encryption System
+C. Data Encoding Security
+D. Digital Encoding Standard
+ANSWER: A
+
+14. What is the block size of the DES algorithm?
+A. 32 bits
+B. 64 bits
+C. 128 bits
+D. 256 bits
+ANSWER: B
+
+15. How many rounds are performed in the DES algorithm?
+A. 8 rounds
+B. 10 rounds
+C. 16 rounds
+D. 32 rounds
+ANSWER: C
+
+16. What is the effective key length of DES?
+A. 40 bits
+B. 56 bits
+C. 64 bits
+D. 128 bits
+ANSWER: B
+
+17. What is a hash function?
+A. A function that converts data into a fixed-length hash value
+B. A function that encrypts data using two keys
+C. A function that compresses images
+D. A function that deletes files
+ANSWER: A
+
+18. Which of the following is a property of a cryptographic hash function?
+A. It always produces variable-length output
+B. It produces fixed-length output
+C. It requires a public and private key
+D. It always allows recovery of original data
+ANSWER: B
+
+19. Which of the following is a commonly used cryptographic hash algorithm?
+A. SHA-256
+B. DES
+C. RSA
+D. AES
+ANSWER: A
+
+20. What is the main purpose of a digital signature?
+A. To compress data
+B. To provide authentication and integrity
+C. To increase network speed
+D. To delete unwanted files
+ANSWER: B
+
+21. Which key is generally used to create a digital signature?
+A. Public key of the sender
+B. Private key of the sender
+C. Public key of the receiver
+D. Secret key of the receiver
+ANSWER: B
+
+22. Which key is used to verify a digital signature?
+A. Private key of the sender
+B. Public key of the sender
+C. Secret key of the receiver
+D. Session key
+ANSWER: B
+
+23. What is a digital certificate?
+A. An electronic document that verifies the identity of an entity
+B. A document used to store passwords
+C. A software installation file
+D. An encrypted database
+ANSWER: A
+
+24. Which organization issues digital certificates?
+A. Internet Service Provider
+B. Certificate Authority
+C. Operating System
+D. Web Browser
+ANSWER: B
+
+25. What is the primary purpose of a digital certificate?
+A. To verify the ownership of a public key
+B. To increase computer memory
+C. To remove viruses
+D. To improve processor speed
+ANSWER: A

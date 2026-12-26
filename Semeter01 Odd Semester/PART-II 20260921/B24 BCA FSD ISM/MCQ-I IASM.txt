@@ -1,0 +1,174 @@
+1. What is the primary objective of computer security?
+A. To increase computer speed
+B. To protect information and resources
+C. To reduce storage space
+D. To improve graphics
+ANSWER: B
+
+2. Which of the following is a type of security attack?
+A. Passive attack
+B. Active attack
+C. Both A and B
+D. None of the above
+ANSWER: C
+
+3. Which attack involves monitoring network communication without modifying data?
+A. Active attack
+B. Passive attack
+C. Masquerade attack
+D. Replay attack
+ANSWER: B
+
+4. Which of the following is an example of computer crime?
+A. Online banking fraud
+B. Typing a document
+C. Printing a file
+D. Installing software
+ANSWER: A
+
+5. Which security service ensures that information is accessible to authorized users?
+A. Confidentiality
+B. Authentication
+C. Availability
+D. Non-repudiation
+ANSWER: C
+
+6. Which security service protects data from unauthorized modification?
+A. Integrity
+B. Availability
+C. Confidentiality
+D. Authentication
+ANSWER: A
+
+7. Which security service verifies the identity of a user?
+A. Confidentiality
+B. Authentication
+C. Availability
+D. Integrity
+ANSWER: B
+
+8. What is the main purpose of confidentiality?
+A. To prevent unauthorized access to information
+B. To increase network speed
+C. To delete unwanted files
+D. To improve system performance
+ANSWER: A
+
+9. Which of the following is a security mechanism?
+A. Encryption
+B. Formatting
+C. Printing
+D. Scanning documents
+ANSWER: A
+
+10. What is the primary purpose of a digital signature?
+A. To compress data
+B. To verify authenticity and integrity
+C. To increase storage capacity
+D. To delete information
+ANSWER: B
+
+11. What is cybercrime?
+A. Crime committed using computers or networks
+B. Normal computer programming
+C. Hardware maintenance
+D. Software installation
+ANSWER: A
+
+12. Which of the following is an example of cybercrime?
+A. Phishing
+B. Data entry
+C. File saving
+D. Word processing
+ANSWER: A
+
+13. Which Indian law deals with electronic transactions and cybercrime?
+A. Indian Penal Code only
+B. Information Technology Act, 2000
+C. Copyright Act, 1957
+D. Companies Act, 2013
+ANSWER: B
+
+14. The Information Technology Act was enacted in which year in India?
+A. 1995
+B. 2000
+C. 2005
+D. 2010
+ANSWER: B
+
+15. Which section of the Information Technology Act deals with identity theft?
+A. Section 43
+B. Section 66C
+C. Section 67
+D. Section 72
+ANSWER: B
+
+16. What is cryptography?
+A. The process of protecting information using mathematical techniques
+B. The process of deleting files
+C. The process of formatting a computer
+D. The process of creating databases
+ANSWER: A
+
+17. What is plaintext in cryptography?
+A. Encrypted information
+B. Original readable message
+C. Secret key
+D. Cipher algorithm
+ANSWER: B
+
+18. What is ciphertext?
+A. Original message
+B. Encrypted message
+C. Public key
+D. Password
+ANSWER: B
+
+19. Which technique replaces each character with another character?
+A. Transposition cipher
+B. Substitution cipher
+C. Block cipher
+D. Stream cipher
+ANSWER: B
+
+20. Which of the following is an example of a substitution cipher?
+A. Caesar cipher
+B. Rail Fence cipher
+C. Columnar transposition
+D. Permutation cipher
+ANSWER: A
+
+21. In a transposition cipher, what happens to the plaintext?
+A. Characters are replaced with new characters
+B. Characters are rearranged in a different order
+C. Characters are deleted
+D. Characters are converted into images
+ANSWER: B
+
+22. Which cipher technique encrypts data in fixed-size blocks?
+A. Stream cipher
+B. Block cipher
+C. Caesar cipher
+D. Substitution cipher
+ANSWER: B
+
+23. Which of the following is an example of a block cipher?
+A. AES
+B. Caesar cipher
+C. Rail Fence cipher
+D. Vigenere cipher
+ANSWER: A
+
+24. What is the main characteristic of a stream cipher?
+A. It encrypts data in fixed-size blocks
+B. It encrypts data one bit or byte at a time
+C. It only encrypts images
+D. It does not use keys
+ANSWER: B
+
+25. Which of the following is commonly used in symmetric key cryptography?
+A. Same key for encryption and decryption
+B. Different public and private keys
+C. No encryption key
+D. Only digital signatures
+ANSWER: A
